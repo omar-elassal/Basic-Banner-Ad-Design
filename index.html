@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Banner Ad Showcase</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+  <!-- Page Header -->
+  <header class="page-header">
+    <div class="container">
+      <p class="label">Ad Creative Studio</p>
+      <h1 class="page-title">Banner Ad <span>Showcase</span></h1>
+      <p class="page-sub">Static web banners across standard IAB dimensions</p>
+    </div>
+  </header>
+
+  <main class="container py-5">
+
+    <!-- ── Leaderboard 728×90 ── -->
+    <section class="ad-section mb-5">
+      <div class="ad-label">
+        <span class="ad-size">728 × 90</span>
+        <span class="ad-name">Leaderboard</span>
+      </div>
+      <div class="ad-stage">
+        <div class="banner leaderboard" id="banner-leaderboard">
+          <div class="banner__bg-shape"></div>
+          <div class="banner__content d-flex align-items-center gap-3">
+            <div class="brand-mark">V</div>
+            <div class="copy">
+              <p class="copy__headline">Velocity Pro</p>
+              <p class="copy__sub">Performance Running Gear — Built for the Mile</p>
+            </div>
+            <a href="#" class="cta-btn ms-auto">Shop Now →</a>
+          </div>
+          <div class="ticker">
+            <span>FREE SHIPPING ON ORDERS OVER $75 &nbsp;•&nbsp; NEW SEASON COLLECTION &nbsp;•&nbsp; LIMITED SIZES &nbsp;•&nbsp; FREE SHIPPING ON ORDERS OVER $75 &nbsp;•&nbsp;</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Medium Rectangle 300×250 ── -->
+    <section class="ad-section mb-5">
+      <div class="ad-label">
+        <span class="ad-size">300 × 250</span>
+        <span class="ad-name">Medium Rectangle</span>
+      </div>
+      <div class="ad-stage">
+        <div class="banner medium-rect" id="banner-mrec">
+          <div class="mrec__top">
+            <div class="dot dot--red"></div>
+            <div class="dot dot--yellow"></div>
+            <div class="dot dot--green"></div>
+            <span class="mrec__eyebrow">Limited Offer</span>
+          </div>
+          <div class="mrec__body">
+            <p class="mrec__discount">50<sup>%</sup></p>
+            <p class="mrec__line">OFF</p>
+            <p class="mrec__product">NOVA SNEAKERS<br/><span>Spring / Summer Collection</span></p>
+          </div>
+          <a href="#" class="mrec__cta">Grab the Deal</a>
+          <div class="mrec__brand">NOVA</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Wide Skyscraper 160×600 ── -->
+    <section class="ad-section mb-5">
+      <div class="ad-label">
+        <span class="ad-size">160 × 600</span>
+        <span class="ad-name">Wide Skyscraper</span>
+      </div>
+      <div class="ad-stage">
+        <div class="banner skyscraper" id="banner-sky">
+          <div class="sky__stripe sky__stripe--1"></div>
+          <div class="sky__stripe sky__stripe--2"></div>
+          <div class="sky__content">
+            <p class="sky__brand">LUMÉ</p>
+            <div class="sky__divider"></div>
+            <p class="sky__headline">Glow Different</p>
+            <p class="sky__body">Premium skincare, science-backed formulas.</p>
+            <ul class="sky__bullets">
+              <li>✦ Vitamin C Serum</li>
+              <li>✦ Retinol Night Cream</li>
+              <li>✦ SPF 50 Moisturiser</li>
+            </ul>
+            <a href="#" class="sky__cta">Explore →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Mobile Banner 320×50 ── -->
+    <section class="ad-section mb-5">
+      <div class="ad-label">
+        <span class="ad-size">320 × 50</span>
+        <span class="ad-name">Mobile Banner</span>
+      </div>
+      <div class="ad-stage">
+        <div class="banner mobile-banner" id="banner-mobile">
+          <span class="mb__icon">🎵</span>
+          <span class="mb__text">Beats Ultra — <strong>30% Off</strong> this week only</span>
+          <a href="#" class="mb__cta">Buy</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Half Page 300×600 ── -->
+    <section class="ad-section mb-5">
+      <div class="ad-label">
+        <span class="ad-size">300 × 600</span>
+        <span class="ad-name">Half Page</span>
+      </div>
+      <div class="ad-stage">
+        <div class="banner half-page" id="banner-half">
+          <div class="hp__grid">
+            <div class="hp__cell hp__cell--1"></div>
+            <div class="hp__cell hp__cell--2"></div>
+            <div class="hp__cell hp__cell--3"></div>
+            <div class="hp__cell hp__cell--4"></div>
+          </div>
+          <div class="hp__overlay">
+            <p class="hp__tag">New Collection</p>
+            <h2 class="hp__title">DRIFT</h2>
+            <p class="hp__sub">Streetwear refined.<br/>Drop 04 — Spring 2026.</p>
+            <a href="#" class="hp__cta">View Lookbook</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="page-footer text-center py-4">
+    <p>© 2026 Ad Creative Studio — All banners are static demos</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="main.js"></script>
+</body>
+</html>
